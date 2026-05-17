@@ -12,8 +12,8 @@ const INDEX_PATH = path.join(ROOT_DIR, 'public', 'index.html');
 const APP_PATH = path.join(ROOT_DIR, 'public', 'app.js');
 const STYLES_PATH = path.join(ROOT_DIR, 'public', 'styles.css');
 
-const REQUIRED_NAME = 'micah gentry';
-const REQUIRED_EMAIL = 'micahgentry99@gmail.com';
+const REQUIRED_NAME = 'micah';
+const REQUIRED_EMAIL = 'micah@bobicah.xyz';
 const REQUIRED_SECTIONS = ['about', 'technical', 'creative', 'childcare & education'];
 
 function getAvailablePort() {
@@ -168,6 +168,7 @@ test('static home page contains the required identity and navigation labels', as
 
   assert.match(text, new RegExp(REQUIRED_NAME));
   assert.match(text, new RegExp(REQUIRED_EMAIL));
+  assert.doesNotMatch(text, /micahgentry99@gmail\.com/);
 
   for (const label of ['home', ...REQUIRED_SECTIONS]) {
     assert.match(text, new RegExp(label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));

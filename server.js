@@ -6,8 +6,8 @@ const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
 const profile = {
-  name: process.env.PROFILE_NAME || 'micah gentry',
-  email: process.env.PROFILE_EMAIL || 'micahgentry99@gmail.com',
+  name: process.env.PROFILE_NAME || 'micah',
+  email: process.env.PROFILE_EMAIL || 'micah@bobicah.xyz',
   sectionLabels: ['about', 'technical', 'creative', 'childcare & education'],
 };
 
